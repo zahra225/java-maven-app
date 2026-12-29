@@ -11,7 +11,7 @@ def buildJar() {
 def buildImage() {
     echo "building the docker image..."
     sh 'docker build -t zahra225/java-maven-app:2.0 .'
-    sh 'docker tag zahra225/java-maven-app:2.0 192.168.255.130:8006/:8007/java-maven-app:2.0'
+    sh 'docker tag zahra225/java-maven-app:2.0 192.168.255.130:8007/java-maven-app:2.0'
 }
 
 def deployApp() {
